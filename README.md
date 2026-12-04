@@ -30,9 +30,10 @@
 
 | Repo | What it does |
 |------|-------------|
-| [**pentest-toolkit**](https://github.com/divshettyy/pentest-toolkit) | 77 pentest scripts + `hakuza/` — AI engagement framework (recon→scan→findings DB→triage→report). One CLI, full lifecycle. |
+| [**pentest-toolkit**](https://github.com/divshettyy/pentest-toolkit) | 96 pentest tools via `pt` CLI + `hakuza/` — AI engagement framework (recon→scan→findings DB→triage→report). One CLI, full lifecycle. |
+| [**Red-Team**](https://github.com/divshettyy/Red-Team) | Autonomous 7-phase Red-Team orchestration platform (`hakuza.py`) — parallel fireteam agents, attack-surface graph, PoC generation, and ATT&CK/ATLAS coverage. |
 | [**Dorks**](https://github.com/divshettyy/Dorks) | 1000+ Google & Shodan dorks — live GitHub Pages site, domain substitution, copy-to-clipboard. For authorized recon. |
-| [**cve-hunter**](https://github.com/divshettyy/cve-hunter) | Fingerprint services, match NVD CVEs, score with EPSS+CISA KEV, generate disclosure drafts. |
+| [**cve-hunter**](https://github.com/divshettyy/cve-hunter) | Fingerprint services, match NVD/OSV CVEs, filter false positives (version-range + Nuclei confirm), score with EPSS+CISA KEV, audit repos, and generate CNA disclosure drafts. |
 
 #### 🛠️ Builder / AI Tools
 
@@ -66,25 +67,25 @@
 ### Toolkit I run on
 
 <p align="left">
-  <a href="https://github.com/projectdiscovery/nuclei"><img src="https://img.shields.io/badge/nuclei-★32.9k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/projectdiscovery/subfinder"><img src="https://img.shields.io/badge/subfinder-★14.8k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/projectdiscovery/katana"><img src="https://img.shields.io/badge/katana-★17.8k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/ffuf/ffuf"><img src="https://img.shields.io/badge/ffuf-★17.0k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/owasp-amass/amass"><img src="https://img.shields.io/badge/amass-★15.5k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/swisskyrepo/PayloadsAllTheThings"><img src="https://img.shields.io/badge/PayloadsAllTheThings-★82.6k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/danielmiessler/SecLists"><img src="https://img.shields.io/badge/SecLists-★74.7k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/six2dez/reconftw"><img src="https://img.shields.io/badge/reconftw-★8.4k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/epi052/feroxbuster"><img src="https://img.shields.io/badge/feroxbuster-★8.2k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/jhaddix/tbhm"><img src="https://img.shields.io/badge/The%20Bug%20Hunter's%20Methodology-★4.4k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/reddelexc/hackerone-reports"><img src="https://img.shields.io/badge/hackerone--reports-★6.7k-black?style=flat&logo=github" /></a>
-  <a href="https://github.com/halilkirazkaya/arsenal-ng"><img src="https://img.shields.io/badge/arsenal--ng-★756-black?style=flat&logo=github" /></a>
+  <a href="https://github.com/projectdiscovery/nuclei"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&logo=github&label=nuclei&color=black" alt="nuclei stars" /></a>
+  <a href="https://github.com/projectdiscovery/subfinder"><img src="https://img.shields.io/github/stars/projectdiscovery/subfinder?style=flat&logo=github&label=subfinder&color=black" alt="subfinder stars" /></a>
+  <a href="https://github.com/projectdiscovery/katana"><img src="https://img.shields.io/github/stars/projectdiscovery/katana?style=flat&logo=github&label=katana&color=black" alt="katana stars" /></a>
+  <a href="https://github.com/ffuf/ffuf"><img src="https://img.shields.io/github/stars/ffuf/ffuf?style=flat&logo=github&label=ffuf&color=black" alt="ffuf stars" /></a>
+  <a href="https://github.com/owasp-amass/amass"><img src="https://img.shields.io/github/stars/owasp-amass/amass?style=flat&logo=github&label=amass&color=black" alt="amass stars" /></a>
+  <a href="https://github.com/swisskyrepo/PayloadsAllTheThings"><img src="https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings?style=flat&logo=github&label=PayloadsAllTheThings&color=black" alt="PayloadsAllTheThings stars" /></a>
+  <a href="https://github.com/danielmiessler/SecLists"><img src="https://img.shields.io/github/stars/danielmiessler/SecLists?style=flat&logo=github&label=SecLists&color=black" alt="SecLists stars" /></a>
+  <a href="https://github.com/six2dez/reconftw"><img src="https://img.shields.io/github/stars/six2dez/reconftw?style=flat&logo=github&label=reconftw&color=black" alt="reconftw stars" /></a>
+  <a href="https://github.com/epi052/feroxbuster"><img src="https://img.shields.io/github/stars/epi052/feroxbuster?style=flat&logo=github&label=feroxbuster&color=black" alt="feroxbuster stars" /></a>
+  <a href="https://github.com/jhaddix/tbhm"><img src="https://img.shields.io/github/stars/jhaddix/tbhm?style=flat&logo=github&label=The%20Bug%20Hunter's%20Methodology&color=black" alt="The Bug Hunter's Methodology stars" /></a>
+  <a href="https://github.com/reddelexc/hackerone-reports"><img src="https://img.shields.io/github/stars/reddelexc/hackerone-reports?style=flat&logo=github&label=hackerone-reports&color=black" alt="hackerone-reports stars" /></a>
+  <a href="https://github.com/halilkirazkaya/arsenal-ng"><img src="https://img.shields.io/github/stars/halilkirazkaya/arsenal-ng?style=flat&logo=github&label=arsenal-ng&color=black" alt="arsenal-ng stars" /></a>
 </p>
 
 <p align="left">
-  <a href="https://github.com/0xSteph/pentest-ai-agents"><img src="https://img.shields.io/badge/pentest--ai--agents-★2.4k-6C5CE7?style=flat&logo=github" /></a>
-  <a href="https://github.com/SnailSploit/Claude-Red"><img src="https://img.shields.io/badge/Claude--Red-★10.7k-6C5CE7?style=flat&logo=github" /></a>
-  <a href="https://github.com/KeygraphHQ/shannon"><img src="https://img.shields.io/badge/shannon-★51.8k-6C5CE7?style=flat&logo=github" /></a>
-  <a href="https://github.com/0x4m4/hexstrike-ai"><img src="https://img.shields.io/badge/hexstrike--ai-★13.6k-6C5CE7?style=flat&logo=github" /></a>
+  <a href="https://github.com/0xSteph/pentest-ai-agents"><img src="https://img.shields.io/github/stars/0xSteph/pentest-ai-agents?style=flat&logo=github&label=pentest-ai-agents&color=6C5CE7" alt="pentest-ai-agents stars" /></a>
+  <a href="https://github.com/SnailSploit/Claude-Red"><img src="https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=flat&logo=github&label=Claude-Red&color=6C5CE7" alt="Claude-Red stars" /></a>
+  <a href="https://github.com/KeygraphHQ/shannon"><img src="https://img.shields.io/github/stars/KeygraphHQ/shannon?style=flat&logo=github&label=shannon&color=6C5CE7" alt="shannon stars" /></a>
+  <a href="https://github.com/0x4m4/hexstrike-ai"><img src="https://img.shields.io/github/stars/0x4m4/hexstrike-ai?style=flat&logo=github&label=hexstrike-ai&color=6C5CE7" alt="hexstrike-ai stars" /></a>
 </p>
 
 ---
