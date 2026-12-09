@@ -30,7 +30,7 @@
 
 | Repo | What it does |
 |------|-------------|
-| [**pentest-toolkit**](https://github.com/divshettyy/pentest-toolkit) | 96 pentest tools via `pt` CLI + `hakuza/` — AI engagement framework (recon→scan→findings DB→triage→report). One CLI, full lifecycle. |
+| [**pentest-toolkit**](https://github.com/divshettyy/pentest-toolkit) | Engagement reporting and findings management. [Offline demo and verified output](https://github.com/divshettyy/pentest-toolkit/pull/20) — two observations consolidate into one report with both sources retained. |
 | [**Red-Team**](https://github.com/divshettyy/Red-Team) | Autonomous 7-phase Red-Team orchestration platform (`hakuza.py`) — parallel fireteam agents, attack-surface graph, PoC generation, and ATT&CK/ATLAS coverage. |
 | [**Dorks**](https://github.com/divshettyy/Dorks) | 1000+ Google & Shodan dorks — live GitHub Pages site, domain substitution, copy-to-clipboard. For authorized recon. |
 | [**cve-hunter**](https://github.com/divshettyy/cve-hunter) | Fingerprint services, match NVD/OSV CVEs, filter false positives (version-range + Nuclei confirm), score with EPSS+CISA KEV, audit repos, and generate CNA disclosure drafts. |
