@@ -8,9 +8,9 @@ My certifications include CEH, CRTP and CAISP. [Contact me on LinkedIn](https://
 
 ### Preserve the evidence when two reviewers report the same issue
 
-Two reviewers find the same missing security header. An assessor needs one finding for remediation and both observations for the audit trail. In **pentest-toolkit**, an offline example feeds two synthetic records into the reporting CLI. The Markdown output contains one low-severity finding and names both sources. A separate export test checks that each reviewer’s evidence stays attached to the right source.
+Two reviewers find the same missing security header. An assessor needs one finding for remediation and both observations for the audit trail. In **pentest-toolkit**, an offline example feeds two synthetic records into the reporting CLI. The Markdown output contains one low-severity finding and names both sources. A clean Ubuntu job installs the checked-out package with pipx and Python 3.12, then runs the README example outside the repository. It checks both evidence notes in the generated report.
 
-[Try the reporting example](https://github.com/divshettyy/pentest-toolkit/blob/3631d2122d1df45b5c390f98382790a47def99b7/docs/reporting.md#try-the-offline-example) · [See the export test and results](https://github.com/divshettyy/pentest-toolkit/pull/20)
+[Try the reporting example](https://github.com/divshettyy/pentest-toolkit/blob/2a0b047cbd386ddcee82732308a8705f51b0456b/README.md#try-the-installed-reporter-offline) · [See the installed report and checks](https://github.com/divshettyy/pentest-toolkit/actions/runs/48592192594/job/149316379545)
 
 ### Measure when a package version raises a false alarm
 
@@ -34,7 +34,7 @@ Run `python -m benchmarks.advisory_inventory` from the project root to see each 
 | Repo | What it does |
 |------|-------------|
 | [**aura**](https://github.com/divshettyy/aura) | Local voice assistant for Windows — offline wake word + STT, permission-gated actions, Claude as the AI brain. |
-| [**pricepilot**](https://github.com/divshettyy/pricepilot) | Compares shopping offers and price history. Shows what is due at checkout and what comes back later. [See the checkout tests](https://github.com/divshettyy/pricepilot/pull/3). |
+| [**pricepilot**](https://github.com/divshettyy/pricepilot) | Compares shopping offers and price history. Shows what is due at checkout and what comes back later. [Try the offline demo](https://github.com/divshettyy/pricepilot#try-a-comparison). |
 | [**clipforge**](https://github.com/divshettyy/clipforge) | Turns long videos into captioned vertical clips using transcription and face tracking. |
 | [**in-vinci**](https://github.com/divshettyy/in-vinci) | Beat-synced phonk motorcycle reel maker — librosa beat detection → aligned vertical 9:16 edit. |
 | [**gig-radar**](https://github.com/divshettyy/gig-radar) | Freelance radar — polls 9 feeds, dedupes, filters remote AI work, alerts via email/SMS with local dashboard. |
