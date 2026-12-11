@@ -14,11 +14,11 @@ Two reviewers find the same missing security header. An assessor needs one findi
 
 ### Measure when a package version raises a false alarm
 
-An upstream version alone can be misleading when a Linux distributor backports a security fix. I tested **CVE Hunter** against a frozen set of three curl and Requests advisories. A simple version cutoff got 9 of 13 labeled cases right. Inventory triage got 11 right. Both returned “unknown” for all three missing versions. The two remaining false alarms were Ubuntu packages that already contained fixes.
+An upstream version alone can be misleading when a Linux distributor backports a security fix. I tested **CVE Hunter** against a frozen set of three curl and Requests advisories. A simple version cutoff got 9 of 13 labeled cases right. Inventory triage initially got 11 right. After adding Ubuntu’s published fixed package revisions, it got all 13 right and returned “unknown” for the three missing versions. On two additional advisories, the same rules got 9 of 11 labeled versions right, with two false alarms on patched Ubuntu packages and two correct abstentions for missing versions.
 
 Run `python -m benchmarks.advisory_inventory` from the project root to see each prediction beside its label. The cases were hand-selected to exercise affected ranges and package revisions.
 
-[Read the labeled cases](https://github.com/divshettyy/cve-hunter/blob/03397c0cc92a291917504d3dd096e8d3b96fe904/benchmarks/advisory_cases.json) · [See the benchmark output](https://github.com/divshettyy/cve-hunter/actions/runs/48589891486/job/149306559805)
+[Read the labeled cases](https://github.com/divshettyy/cve-hunter/blob/03397c0cc92a291917504d3dd096e8d3b96fe904/benchmarks/advisory_cases.json) · [Compare the regression and new advisory results](https://github.com/divshettyy/cve-hunter/actions/runs/48811217473)
 
 ## More projects
 
