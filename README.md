@@ -14,11 +14,13 @@ Two reviewers find the same missing security header. An assessor needs one findi
 
 ### Measure when a package version raises a false alarm
 
-An upstream version alone can be misleading when a Linux distributor backports a security fix. I tested **CVE Hunter** against a frozen set of three curl and Requests advisories. A simple version cutoff got 9 of 13 labeled cases right. Inventory triage initially got 11 right. After adding Ubuntu’s published fixed package revisions, it got all 13 right and returned “unknown” for the three missing versions. On two additional advisories, the same rules got 9 of 11 labeled versions right, with two false alarms on patched Ubuntu packages and two correct abstentions for missing versions.
+When a Linux distributor backports a fix, an older version number can raise a false alarm. I tested **CVE Hunter** against 13 hand-labeled package versions. A simple cutoff got 9 right. The inventory checker got 11 right on its first run and 13 after I added Ubuntu’s package records.
 
-Run `python -m benchmarks.advisory_inventory` from the project root to see each prediction beside its label. The cases were hand-selected to exercise affected ranges and package revisions.
+I then tried two more advisories. The checker got 9 of 11 right. Both errors involved curl packages patched by Ubuntu. After adding the published revisions, it got all 11 right on the same cases and returned “unknown” for both missing versions. That second run checks the fix on known examples.
 
-[Read the labeled cases](https://github.com/divshettyy/cve-hunter/blob/03397c0cc92a291917504d3dd096e8d3b96fe904/benchmarks/advisory_cases.json) · [Compare the regression and new advisory results](https://github.com/divshettyy/cve-hunter/actions/runs/48811217473)
+Run `python -m benchmarks.advisory_inventory --suite holdout` from the project root to see the second set of predictions and labels.
+
+[Read the labeled cases](https://github.com/divshettyy/cve-hunter/blob/03397c0cc92a291917504d3dd096e8d3b96fe904/benchmarks/advisory_cases.json) · [First evaluation](https://github.com/divshettyy/cve-hunter/actions/runs/48811217473) · [Retest after the fix](https://github.com/divshettyy/cve-hunter/actions/runs/48920567350)
 
 ## More projects
 
