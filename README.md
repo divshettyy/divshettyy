@@ -22,6 +22,14 @@ Run `python -m benchmarks.advisory_inventory --suite holdout` from the project r
 
 [Read the labeled cases](https://github.com/divshettyy/cve-hunter/blob/03397c0cc92a291917504d3dd096e8d3b96fe904/benchmarks/advisory_cases.json) · [First evaluation](https://github.com/divshettyy/cve-hunter/actions/runs/48811217473) · [Retest after the fix](https://github.com/divshettyy/cve-hunter/actions/runs/48920567350)
 
+## Reproducible examples
+
+These examples use synthetic data. Each link points to the revision that was tested.
+
+- [**Citation Check**](https://github.com/divshettyy/cve-hunter/blob/80febe62029e5387d68a988d03f5348c3a335e61/citation_review/README.md) — Compare 168 sample citations with a reference list. Review 96 exceptions offline, save notes and export the rows that need follow-up. [View checks](https://github.com/divshettyy/cve-hunter/actions/runs/49189198319)
+- [**PricePilot**](https://github.com/divshettyy/pricepilot/blob/853c8274d3acf885bb9bd14708f6109e86fd82e4/tests/check_marketplace_pages.py) — Replay two simulated shopping pages in Chromium. Check that a changed discount is picked up and two product variants stay separate. [View checks](https://github.com/divshettyy/pricepilot/actions/runs/49189003417)
+- [**In-Vinci**](https://github.com/divshettyy/in-vinci/blob/549af18f9901044e15c581e640cf55792d7dc1a5/tests/test_long_export.py) — Render 120 synthetic clips at mixed source frame rates, then decode all 3,000 output frames and compare every cut with the plan. [View checks](https://github.com/divshettyy/in-vinci/actions/runs/49189653223)
+
 ## More projects
 
 ### Security
