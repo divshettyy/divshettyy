@@ -1,8 +1,20 @@
-# Divith Shetty
+# Divith D Shetty
 
-I’m an application security engineer. I review web and mobile apps, APIs and source code, with a focus on authorization and business logic. I build tools for the parts of an assessment that need careful judgment, including deciding which findings to report and whether a package is affected.
+I’m an **Offensive Security Consultant (Web/API/Mobile/AI Security)** with
+4+ years in BFSI security. Most recently I was an Associate at
+Alvarez & Marsal; I’m currently on a career break and available
+immediately. Based in Udupi, India — open to relocation (visa
+sponsorship required outside India).
 
-My certifications include CEH, CRTP and CAISP. [Contact me on LinkedIn](https://www.linkedin.com/in/divith-shetty)
+I review web and mobile apps, APIs and source code, with a focus on
+authorization and business logic. I build tools for the parts of an
+assessment that need careful judgment, including deciding which
+findings to report and whether a package is affected.
+
+Certifications: CEH v12, MCRTA/CRTP, CAISP. HTB COAE/CPTS in progress.
+Languages: English, Hindi, Kannada, Tulu.
+
+[Contact me on LinkedIn](https://www.linkedin.com/in/divith-shetty) · [divithdshetty@gmail.com](mailto:divithdshetty@gmail.com) · [Resume](RESUME.md)
 
 ## Selected work
 
@@ -28,7 +40,9 @@ Run `python -m benchmarks.advisory_inventory --suite holdout` from the project r
 
 | Repo | What it does |
 |------|-------------|
-| [**Red-Team**](https://github.com/divshettyy/Red-Team) | Workspace for organizing security assessments and tracking coverage. |
+| [**pentest-toolkit**](https://github.com/divshettyy/pentest-toolkit) | Offline reporting and assessment toolkit — see the evidence example above. |
+| [**cve-hunter**](https://github.com/divshettyy/cve-hunter) | Package/advisory inventory checker measured against hand-labeled cases — see above. |
+| [**Red-Team**](https://github.com/divshettyy/Red-Team) | Red-team research workspace: engagement tracking, findings, reporting and a 127-entry ATT&CK technique library. Orchestration execution phases are prototypes, not autonomous — the README states the honest status. |
 | [**Dorks**](https://github.com/divshettyy/Dorks) | Searchable reference for Google and Shodan queries. |
 
 ### Other tools
@@ -38,7 +52,7 @@ Run `python -m benchmarks.advisory_inventory --suite holdout` from the project r
 | [**aura**](https://github.com/divshettyy/aura) | Local voice assistant for Windows — offline wake word + STT, permission-gated actions, Claude as the AI brain. |
 | [**pricepilot**](https://github.com/divshettyy/pricepilot) | Compares shopping offers and price history. Shows what is due at checkout and what comes back later. [Try the offline demo](https://github.com/divshettyy/pricepilot#try-a-comparison). |
 | [**clipforge**](https://github.com/divshettyy/clipforge) | Turns long videos into captioned vertical clips using transcription and face tracking. |
-| [**in-vinci**](https://github.com/divshettyy/in-vinci) | Beat-synced phonk motorcycle reel maker — librosa beat detection → aligned vertical 9:16 edit. |
+| [**in-vinci**](https://github.com/divshettyy/in-vinci) | Beat-synced phonk motorcycle reel maker — committed Python engine (beat detection, clip analysis, cut plans) + local ffmpeg render to vertical 9:16. Media does not ship with the repo. |
 | [**gig-radar**](https://github.com/divshettyy/gig-radar) | Freelance radar — polls 9 feeds, dedupes, filters remote AI work, alerts via email/SMS with local dashboard. |
 
 [Browse all public repositories](https://github.com/divshettyy?tab=repositories)
