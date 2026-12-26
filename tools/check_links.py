@@ -50,8 +50,13 @@ def main(argv=None) -> int:
     problems = []
     for name in args.files:
         p = Path(name)
-        if p.exists():
+        if not p.is_file():
+            problems.append(f"{p}: missing or unreadable input file")
+            continue
+        try:
             problems += check_file(p, external=args.external)
+        except (OSError, UnicodeError) as exc:
+            problems.append(f"{p}: cannot read input ({type(exc).__name__})")
     for problem in problems:
         print("BROKEN:", problem)
     print(f"checked {len(args.files)} file(s), {len(problems)} problem(s)")

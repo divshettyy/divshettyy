@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from check_links import check_file, extract  # noqa: E402
+from check_links import check_file, extract, main  # noqa: E402
 
 
 class TestCheckLinks(unittest.TestCase):
@@ -26,11 +26,16 @@ class TestCheckLinks(unittest.TestCase):
             self.assertEqual(len(problems), 1)
             self.assertIn("NOPE.md", problems[0])
 
+    def test_missing_input_fails(self):
+        with tempfile.TemporaryDirectory() as td:
+            self.assertEqual(main([str(Path(td) / "missing.md")]), 1)
+            self.assertEqual(main([td]), 1)
+
     def test_profile_files_pass_offline(self):
         root = Path(__file__).resolve().parents[1]
         for name in ("README.md", "RESUME.md"):
-            if (root / name).exists():
-                self.assertEqual(check_file(root / name), [], name)
+            self.assertTrue((root / name).is_file(), name)
+            self.assertEqual(check_file(root / name), [], name)
 
 
 if __name__ == "__main__":
